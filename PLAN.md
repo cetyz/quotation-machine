@@ -32,9 +32,9 @@ These gate later phases. Chase them early so nothing stalls.
 
 ## Phase 1 — Repository & project scaffolding
 
-- [ ] Run `git init` (repo is currently not a git repository) and make an initial commit.
-- [ ] Add `.gitignore` (secrets, `token.json`, OAuth client secret, `__pycache__/`, `.venv/`, `*.pyc`, local audio temp files, `.env`).
-- [ ] Choose implementation language/runtime for the MCP & core (recommend **Python** — faster-whisper, Google client libs, simple pure-function testing). Record in README.
+- [x] Run `git init` (repo is currently not a git repository) and make an initial commit.
+- [~] Add `.gitignore` (secrets, `token.json`, OAuth client secret, `__pycache__/`, `.venv/`, `*.pyc`, local audio temp files, `.env`).
+- [x] Choose implementation language/runtime for the MCP & core (recommend **Python** — faster-whisper, Google client libs, simple pure-function testing). Record in README.
 - [ ] Create directory structure:
   - [ ] `mcp/` — custom Google MCP server
   - [ ] `core/` — pure logic (pricing, pagination, naming, registry rules)
